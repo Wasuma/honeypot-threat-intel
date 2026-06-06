@@ -1,0 +1,12 @@
+# Local config and anything sensitive — never commit
+config.env
+*.log
+samples/
+.reported_samples
+.seen_urls
+.dshield_last
+pending-iocs.txt
+
+# python
+__pycache__/
+*.pyc
